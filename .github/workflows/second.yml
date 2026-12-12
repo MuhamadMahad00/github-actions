@@ -5,12 +5,12 @@ name: Hello
 on:
    workflow_dispatch:
   #push:
-    branches: [main]
+    #branches: [main]
   #   paths:
   #     - '**.html'
 
-  pull_request:
-    branches: [main]
+  #pull_request:
+    #branches: [main]
 
 # these are jobs inside the workflow
 jobs:
